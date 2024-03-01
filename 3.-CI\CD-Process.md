@@ -1,3 +1,8 @@
+---
+> **"Automation is the most remarkable tool that we've ever come up with. It's the equivalent of a bicycle for our minds."**  
+> _- Steve Jobs (adapted)_
+---
+
 # More time coding, less time doing manual work
 
 Lots of tasks are prime targets for automation, and thanks to `GitHub Actions` they are easily addressable through workflows, environments and jobs.
